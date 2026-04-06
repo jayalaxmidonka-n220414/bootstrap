@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Chimtu AI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>🤖 Chimtu AI</h2>
+    <button onclick="newChat()">+ New Chat</button>
+</div>
+
+<!-- Chat -->
+<div class="chat-container">
+
+    <div class="chat-box" id="chatBox">
+        <div class="message bot">Hello 👋 I'm Chimtu AI. How can I help?</div>
+    </div>
+
+    <div class="input-area">
+        <input type="text" id="input" placeholder="Send a message..." onkeypress="handleKey(event)">
+        <button onclick="send()">Send</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
